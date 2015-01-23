@@ -1,2 +1,2 @@
 Welcome to the srinivas_Cl wiki!  23 01 2015
-<input type="text" />
+ 
